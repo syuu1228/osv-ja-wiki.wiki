@@ -1,6 +1,9 @@
 OSvの日本語メモを書き込む用のWikiです。
 個人的な記録や自分のブログへのリンクなど、何でも貼って下さい。
 
+### 本家
+[osv.io](http://osv.io)
+
 ### OSv-ja 掲示板
 [なにかあったらスレ立てて書き込んでね](https://github.com/syuu1228/osv-ja-wiki/issues)
 
