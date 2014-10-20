@@ -10,3 +10,6 @@ OSvのレポジトリで
 
 でサンプルスクリプトを実行可能です
 [サンプルスクリプト はここにあるものが使えます．](https://github.com/cloudius-systems/osv-apps/tree/master/ruby-example/sample_codes)
+
+ビルドの時にこのsample_codesディレクトリに任意のRubyスクリプトを配置しておく事で，OSv上で実行できると思います．
+もしRubyスクリプトがなんらかのエラーで動かなかった場合は，[@kotatsu_mi](http://twitter.com/kotatsu_mi) まで
