@@ -5,6 +5,7 @@ OSvの日本語メモを書き込む用のWikiです。
 
 * [とりあえず試す](https://github.com/syuu1228/osv-ja-wiki/wiki/%E3%81%A8%E3%82%8A%E3%81%82%E3%81%88%E3%81%9A%E8%A9%A6%E3%81%99)
 * [Javaアプリのポーティング](https://github.com/syuu1228/osv-ja-wiki/wiki/Java%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%83%9D%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0)
+* [ネイティブアプリのポーティング](https://github.com/syuu1228/osv-ja-wiki/wiki/%E3%83%8D%E3%82%A4%E3%83%86%E3%82%A3%E3%83%96%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%83%9D%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0)
 
 ### リンク集
 
