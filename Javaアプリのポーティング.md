@@ -9,3 +9,8 @@ Capstanfileを開き、files:にjarファイルなどのデプロイするファ
 ビルドを行わないならbuild:からコマンドを削除
 
 cmdlineに正しいjarファイル名を指定
+
+````
+capstan build # VMイメージの作成
+capstan run # VMイメージの実行
+````
