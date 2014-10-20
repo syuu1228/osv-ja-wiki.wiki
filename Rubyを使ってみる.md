@@ -1,4 +1,5 @@
-OSvのビルドが必要です．まずOSvのREADME.mdに記述されてるパッケージをインストールしてください
+OSvのビルドが必要になります．
+まずはこちらを参考にしてください [とりあえず試す](https://github.com/syuu1228/osv-ja-wiki/wiki/とりあえず試す)
 
 OSvのレポジトリで
 > make image=ruby,ruby-example
