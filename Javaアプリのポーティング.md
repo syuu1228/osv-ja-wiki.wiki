@@ -14,3 +14,5 @@ cmdlineに正しいjarファイル名を指定
 capstan build # VMイメージの作成
 capstan run # VMイメージの実行
 ````
+
+何か動いたら[@syuu1228](https://twitter.com/syuu1228)まで送って下さい。
