@@ -20,7 +20,7 @@ OSvの日本語メモを書き込む用のWikiです。
 * [Capstanを使ったJavaアプリのポーティング](https://github.com/syuu1228/osv-ja-wiki/wiki/Capstan%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9FJava%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%83%9D%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0)
 * [Capstanを使ったネイティブアプリのポーティング](https://github.com/syuu1228/osv-ja-wiki/wiki/Capstan%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E3%83%8D%E3%82%A4%E3%83%86%E3%82%A3%E3%83%96%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%83%9D%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0)
 
-### リンク集
+### プレゼン資料
 * クラウドOS「OSv」のご紹介 @ osc2014-tokyo [スライド](http://www.slideshare.net/syuu1228/osv-in-osc2014-tokyofall) | [動画](http://www.ustream.tv/recorded/54173703)
 * OSvの概要と実装 [スライド](http://www.slideshare.net/syuu1228/osv-40280695)
 * [OSvパンフレット v3 @ osc2014-tokyo (SaveでPDFダウンロード）](http://www.slideshare.net/syuu1228/osv-v3)
