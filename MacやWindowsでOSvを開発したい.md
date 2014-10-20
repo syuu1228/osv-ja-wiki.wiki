@@ -2,6 +2,7 @@ VMwareでFedora 20を実行して、ネステッドVMを有効にする必要が
 
 # VMイメージ
 [ダウンロード](https://www.amazon.co.jp/clouddrive/share/ShIwQBcG-wHxnuFASCyhH8y9PEC0MlQog_Nkutw-BDU)
+ユーザ名とパスワードはroot:osvdev, osvdev:osvdev
 
 # ネステッドVMの有効化
 ![これ](http://media.tumblr.com/tumblr_mbiy8sAZJy1r9o6wl.png)
