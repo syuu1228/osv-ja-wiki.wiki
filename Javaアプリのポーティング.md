@@ -5,5 +5,7 @@ git clone https://github.com/penberg/capstan-example-java
 mvnでアプリをビルドするようにpom.xmlを編集（jarファイルを直接デプロイするなら必要無し）
 
 Capstanfileを開き、files:にjarファイルなどのデプロイするファイルを列挙
+
 ビルドを行わないならbuild:からコマンドを削除
+
 cmdlineに正しいjarファイル名を指定
