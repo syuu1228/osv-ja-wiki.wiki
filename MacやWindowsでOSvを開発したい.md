@@ -5,6 +5,8 @@ VMwareでFedora 20を実行して、ネステッドVMを有効にする必要が
 
 ユーザ名とパスワードはroot:osvdev, osvdev:osvdev
 
+/home/osvdev/osv にソースコードを展開・ビルド済みなので直ぐに開発を開始できます。
+
 # ネステッドVMの有効化
 ![これ](http://media.tumblr.com/tumblr_mbiy8sAZJy1r9o6wl.png)
 
