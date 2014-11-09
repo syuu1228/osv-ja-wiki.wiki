@@ -1,4 +1,4 @@
-今のところLua CLIイメージ以外では無効にされるため、image=<app>,httpserverのように明示的にビルドする必要がある。
+REST APIが有効なイメージの作成方法は(WebUI)[https://github.com/syuu1228/osv-ja-wiki/wiki/WebUI]を参照。
 
 ### 使い方
 ````
