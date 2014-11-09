@@ -19,6 +19,6 @@ curl -X POST -d cmdline="java.so -jar js.jar" http://192.168.122.89:8000/os/cmdl
 
 5. OSvインスタンスを再起動
 ```
-curl -X POST -d cmdline="java.so -jar js.jar" http://192.168.122.89:8000/os/cmdline
+curl -X POST http://192.168.122.89:8000/os/reboot
 ```
 
