@@ -1,4 +1,4 @@
-REST APIが有効なイメージの作成方法は(WebUI)[https://github.com/syuu1228/osv-ja-wiki/wiki/WebUI]を参照。
+REST APIが有効なイメージの作成方法は[WebUI](https://github.com/syuu1228/osv-ja-wiki/wiki/WebUI)を参照。
 
 ### 使い方
 ````
