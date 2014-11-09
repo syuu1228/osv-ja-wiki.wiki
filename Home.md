@@ -11,6 +11,7 @@ OSvの日本語メモを書き込む用のWikiです。
 
 * [とりあえず試す](https://github.com/syuu1228/osv-ja-wiki/wiki/%E3%81%A8%E3%82%8A%E3%81%82%E3%81%88%E3%81%9A%E8%A9%A6%E3%81%99)
 * [Rubyを使ってみる](https://github.com/syuu1228/osv-ja-wiki/wiki/Ruby%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%8B)
+* [WebUI](https://github.com/syuu1228/osv-ja-wiki/wiki/WebUI)
 
 ### 開発資料
 * [MacやWindowsでOSvを開発したい](https://github.com/syuu1228/osv-ja-wiki/wiki/Mac%E3%82%84Windows%E3%81%A7OSv%E3%82%92%E9%96%8B%E7%99%BA%E3%81%97%E3%81%9F%E3%81%84)
