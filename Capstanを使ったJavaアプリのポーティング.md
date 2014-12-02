@@ -1,5 +1,5 @@
 ````
-git clone https://github.com/penberg/capstan-example-java
+git clone https://github.com/cloudius-systems/capstan-example-java
 ````
 
 mvnでアプリをビルドするようにpom.xmlを編集（jarファイルを直接デプロイするなら必要無し）
