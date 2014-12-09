@@ -14,6 +14,7 @@ OSvの日本語メモを書き込む用のWikiです。
 * [[WebUI]]
 * [[ファイルのアップロード]]
 * [Capstanの使い方](http://d.hatena.ne.jp/syuu1228/20141209/1418143456)
+
 ### 開発資料
 * [[MacやWindowsでOSvを開発したい]]
 * [[FedoraじゃないLinuxディストリでOSvを開発したい]]
